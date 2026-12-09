@@ -1,4 +1,4 @@
-# [AI NATIVE PRODUCT / FEATURE NAME] — PRD
+# [AI NATIVE PRODUCT / FEATURE NAME] - PRD
 ## Intention - This one is co-created with AI based on recent learnings on native AI-Product Management and general Product Management experience from the past 
 
 <!--
