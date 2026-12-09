@@ -1,4 +1,5 @@
-# [PRODUCT / FEATURE NAME] — PRD
+# [AI NATIVE PRODUCT / FEATURE NAME] — PRD
+## Intention - This one is co-created with AI based on recent learnings for a native AI Product
 
 <!--
 HOW TO USE THIS TEMPLATE
