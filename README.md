@@ -3,6 +3,8 @@ PRD 01: Logistics SLA Alerting
 - What it is about: Catching SLA breaches before the customer does
 - Intention: Using AI to draft a PRD for non AI Product
 
+---
+
 AI_Native_PRD_Template.md
 - Domain: Generic
 - What it is about: AI-Native Product's PRD Template
