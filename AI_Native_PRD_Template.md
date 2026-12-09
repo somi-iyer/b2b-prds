@@ -20,7 +20,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 1. Opportunity: User, Workflow, Problem, Hypothesis, Strategy Fit
-
 ### 1.1 User
 [WHO is the user? Role, context, and segment size.]
 <!-- Be specific. "Support agents at mid-size SaaS companies handling 50+ tickets/day" beats "customer support teams". Name one primary user; list secondary users separately. -->
@@ -44,7 +43,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 2. Solution: In Scope, Non-Goals, AI Applicability and Readiness, Potential Side-Effects, Work Breakdown
-
 ### 2.1 In Scope
 - [ITEM 1]
 - [ITEM 2]
@@ -76,7 +74,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 3. Rubric, Judges, Guardrails, Test Cases, Evals and Thresholds
-
 ### 3.1 Rubric
 [HOW is a single AI output scored as good or bad?]
 <!-- Define scoring criteria and rubric weights for each output. Weights should add up to 100%. This determines the weighted score of one output. For example, if one output scores Accuracy 4, Helpfulness 5, Tone 3: Weighted score = (0.5 × 4) + (0.3 × 5) + (0.2 × 3) = 4.1 out of 5. -->
@@ -101,7 +98,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 4. Prototype
-
 - **Working prototype:** [LINK]
 - **Decision log:** [LINK or table below]
 <!-- Link the latest working prototype (not just mockups). The decision log records key choices (model, prompt, UX, data) so future readers know why things are the way they are. Add a row per meaningful decision. -->
@@ -113,7 +109,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 5. Rollout and Rollback
-
 ### 5.1 Exposure
 [WHO sees this first, and how does exposure grow?]
 <!-- Define cohorts (internal, beta, % of users, regions, customer tiers) and how users are assigned (feature flag, allowlist). -->
@@ -139,7 +134,6 @@ HOW TO USE THIS TEMPLATE
 ---
 
 ## 6. Release Criteria, Change Log, Lessons Learnt
-
 ### 6.1 Release Criteria
 <!-- Go/no-go checklist. Every item must be checked (or explicitly waived with an approver) before full release. -->
 
