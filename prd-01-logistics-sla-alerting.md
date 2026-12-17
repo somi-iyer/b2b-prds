@@ -1,5 +1,5 @@
 # PRD: Proactive SLA Breach Alerting for Logistics Ops
-## Intention - This one is created using AI for a non-AI Product, with minimal inputs and no editing post LLM generation
+## Intention - This one is created using AI as .md for a non-AI Product, with minimal inputs and no editing post LLM generation
 
 **Status:** Draft | **Owner:** [Soumya] | **Domain:** Supply Chain / Logistics SaaS
 
