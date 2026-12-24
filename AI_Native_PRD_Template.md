@@ -68,7 +68,7 @@ HOW TO USE THIS TEMPLATE
 
 | Phase | Scope | Value delivered | Risk mitigated |
 |---|---|---|---|
-| [1] | [WHAT is built] | [WHAT value users or the business get] | [WHAT risk this phase reduces] |
+| [1] | [WHAT is built or Which Part is solved] | [WHAT value users or the business get] | [WHAT risk this phase reduces] |
 | [2] | [SCOPE] | [VALUE] | [RISK] |
 
 ---
